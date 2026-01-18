@@ -1,17 +1,286 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
-  <loc>https://www.textconverter.net/</loc>
-</url>
-<url>
-  <loc>https://www.textconverter.net/about</loc>
-</url>
-<url>
-  <loc>https://www.textconverter.net/contact</loc>
-</url>
-<url>
-  <loc>https://www.textconverter.net/privacy</loc>
-</url>
+
+  <!-- Homepage - English -->
+  <url>
+    <loc>https://www.textconverter.net/</loc>
+    <lastmod>2025-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/" />
+  </url>
+
+  <!-- Homepage - German -->
+  <url>
+    <loc>https://www.textconverter.net/de</loc>
+    <lastmod>2025-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/" />
+  </url>
+
+  <!-- Homepage - Spanish -->
+  <url>
+    <loc>https://www.textconverter.net/es</loc>
+    <lastmod>2025-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/" />
+  </url>
+
+  <!-- Homepage - French -->
+  <url>
+    <loc>https://www.textconverter.net/fr</loc>
+    <lastmod>2025-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/" />
+  </url>
+
+  <!-- Homepage - Chinese (Simplified) -->
+  <url>
+    <loc>https://www.textconverter.net/zh-CN</loc>
+    <lastmod>2025-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/" />
+  </url>
+
+  <!-- About Page - English -->
+  <url>
+    <loc>https://www.textconverter.net/about</loc>
+    <lastmod>2024-07-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/about" />
+  </url>
+
+  <!-- About Page - German -->
+  <url>
+    <loc>https://www.textconverter.net/de/about</loc>
+    <lastmod>2024-07-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/about" />
+  </url>
+
+  <!-- About Page - Spanish -->
+  <url>
+    <loc>https://www.textconverter.net/es/about</loc>
+    <lastmod>2024-07-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/about" />
+  </url>
+
+  <!-- About Page - French -->
+  <url>
+    <loc>https://www.textconverter.net/fr/about</loc>
+    <lastmod>2024-07-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/about" />
+  </url>
+
+  <!-- About Page - Chinese (Simplified) -->
+  <url>
+    <loc>https://www.textconverter.net/zh-CN/about</loc>
+    <lastmod>2024-07-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/about" />
+  </url>
+
+  <!-- Contact Page - English -->
+  <url>
+    <loc>https://www.textconverter.net/contact</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/contact" />
+  </url>
+
+  <!-- Contact Page - German -->
+  <url>
+    <loc>https://www.textconverter.net/de/contact</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/contact" />
+  </url>
+
+  <!-- Contact Page - Spanish -->
+  <url>
+    <loc>https://www.textconverter.net/es/contact</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/contact" />
+  </url>
+
+  <!-- Contact Page - French -->
+  <url>
+    <loc>https://www.textconverter.net/fr/contact</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/contact" />
+  </url>
+
+  <!-- Contact Page - Chinese (Simplified) -->
+  <url>
+    <loc>https://www.textconverter.net/zh-CN/contact</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/contact" />
+  </url>
+
+  <!-- Privacy Page - English -->
+  <url>
+    <loc>https://www.textconverter.net/privacy</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/privacy" />
+  </url>
+
+  <!-- Privacy Page - German -->
+  <url>
+    <loc>https://www.textconverter.net/de/privacy</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/privacy" />
+  </url>
+
+  <!-- Privacy Page - Spanish -->
+  <url>
+    <loc>https://www.textconverter.net/es/privacy</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/privacy" />
+  </url>
+
+  <!-- Privacy Page - French -->
+  <url>
+    <loc>https://www.textconverter.net/fr/privacy</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/privacy" />
+  </url>
+
+  <!-- Privacy Page - Chinese (Simplified) -->
+  <url>
+    <loc>https://www.textconverter.net/zh-CN/privacy</loc>
+    <lastmod>2024-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.textconverter.net/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.textconverter.net/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.textconverter.net/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.textconverter.net/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.textconverter.net/zh-CN/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.textconverter.net/privacy" />
+  </url>
+
 </urlset>
 

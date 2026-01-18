@@ -49,8 +49,12 @@
 useSeoMeta({
   title: 'Text Converter | About us',
   ogTitle: 'Text Converter | About us',
-  description: 'About us page for TextConverter.net',
-  ogDescription: 'About us page for TextConverter.net',
+  description: 'Meet ratHax, the Swiss software engineer behind TextConverter.net. Learn about our Unicode text conversion tool and get in touch.',
+  ogDescription: 'Meet ratHax, the Swiss software engineer behind TextConverter.net. Learn about our Unicode text conversion tool and get in touch.',
+  ogImage: 'https://www.textconverter.net/apple-touch-icon.png',
+  twitterCard: 'summary_large_image',
+  twitterSite: '@godlikeplayer1',
+  twitterCreator: '@godlikeplayer1',
   author: 'ratHax',
 })
 useHead({
