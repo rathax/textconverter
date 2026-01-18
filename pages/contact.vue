@@ -16,8 +16,12 @@
 useSeoMeta({
   title: 'Text Converter | Contact',
   ogTitle: 'Text Converter | Contact',
-  description: 'Contact page for TextConverter.net. You want to get in touch with me? just write a mail!',
-  ogDescription: 'Contact page for TextConverter.net. You want to get in touch with me? just write a mail!',
+  description: 'Contact TextConverter.net for support, feedback, or questions about our Unicode text converter. Email: rathaxdev@gmail.com',
+  ogDescription: 'Contact TextConverter.net for support, feedback, or questions about our Unicode text converter. Email: rathaxdev@gmail.com',
+  ogImage: 'https://www.textconverter.net/apple-touch-icon.png',
+  twitterCard: 'summary_large_image',
+  twitterSite: '@godlikeplayer1',
+  twitterCreator: '@godlikeplayer1',
   author: 'ratHax',
 })
 useHead({

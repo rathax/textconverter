@@ -38,8 +38,12 @@
 useSeoMeta({
     title: 'Text Converter | Privacy Policy',
     ogTitle: 'Text Converter | Privacy Policy',
-    description: 'The Privacy Polixy and terms of use for TextConverter.net',
-    ogDescription: 'The Privacy Polixy and terms of use for TextConverter.net',
+    description: 'The Privacy Policy and terms of use for TextConverter.net',
+    ogDescription: 'The Privacy Policy and terms of use for TextConverter.net',
+    ogImage: 'https://www.textconverter.net/apple-touch-icon.png',
+    twitterCard: 'summary_large_image',
+    twitterSite: '@godlikeplayer1',
+    twitterCreator: '@godlikeplayer1',
     author: 'ratHax',
 })
 
