@@ -197,6 +197,84 @@ watch([locale], () => {
             "@type": "Offer",
             "price": "0"
           }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": t('faq1.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq1.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq2.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq2.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq3.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq3.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq4.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq4.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq5.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq5.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq6.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq6.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq7.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq7.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq8.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq8.answer')
+              }
+            },
+            {
+              "@type": "Question",
+              "name": t('faq9.question'),
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": t('faq9.answer').replace(/<[^>]*>/g, '')
+              }
+            }
+          ]
         }
       ])
     }],
