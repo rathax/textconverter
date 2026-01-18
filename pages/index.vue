@@ -135,6 +135,10 @@ useSeoMeta({
   ogTitle: 'Text Converter | Unicode Text Converter',
   description: () => `${t('title')}`.replace(new RegExp(" <br> ", 'g'), ""),
   ogDescription: `${t('title')}`.replace(new RegExp(" <br> ", 'g'), ""),
+  ogImage: 'https://www.textconverter.net/apple-touch-icon.png',
+  twitterCard: 'summary_large_image',
+  twitterSite: '@godlikeplayer1',
+  twitterCreator: '@godlikeplayer1',
   author: 'ratHax',
   keywords: 'unicode text converter, text converter, unicode converter, fancy text converter, font translate, unicode text transformer, text transformer, qaz wtf"',
 })
